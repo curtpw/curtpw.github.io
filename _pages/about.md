@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.ethanjhulbert.org/sumerian-literature/scholar/2.1.7'>𒌓 𒀭 𒆠 𒀀 𒉆 𒋻 𒊑 𒁕
+subtitle: <a href='https://www.ethanjhulbert.org/sumerian-literature/scholar/2.1.7'>𒌓𒀭𒆠𒀀 𒉆𒋻𒊑𒁕
 
 profile:
   align: right
@@ -52,41 +52,41 @@ Sumerian is more than just the founding language of mesopotamia. Long after the 
 𒉆 𒋻 𒊏 𒊕 𒈬 𒌈 𒅍<br>
 𒂍𒆬𒆕 𒉈 𒄘 𒁉 𒈬  𒌈 𒍣<br>
 𒈗𒉌 𒅕 𒌓 𒉈𒈪𒅗<br>
-𒅗𒌤 𒀀 𒂗 𒊩𒌆 𒄈 𒍪 𒊏 𒅆 𒈬 𒉌 𒃮𒀀𒀭<br>
+𒅗𒌤 𒀀 𒂗 𒊩𒌆 𒄈 𒍪 𒊏 𒅆 𒈬 𒉌 𒃮𒀀𒀭 <br>
 𒂍𒀀 𒉌 𒆕 𒁀 𒈬 𒈾𒅗<br>
 𒂍 𒐐 𒈨 𒁉 𒃲 𒃲 𒆷 𒀀𒀭<br>
 𒅆 𒈬 𒈾 𒉌 𒃻<br>
 𒅗𒌤 𒀀𒂵 𒉌 𒋤 𒁺 𒀀𒀭<br>
 𒅗 𒂊 𒈪 𒉌 𒅇<br>
-𒂵𒈾𒀊 𒅗𒂵 𒈾𒂵𒈾𒀊𒅗<br>
+𒂵𒈾𒀊 𒅗𒂵 𒈾𒂵 𒈾𒀊 𒅗 <br>
 𒅗 𒁀 𒄩 𒈬 𒁕 𒁺<br>
 𒉺𒇻 𒈨 𒉆 𒉣 𒉌 𒊕 𒈠 𒀊<br> 
 𒃻 𒈪 𒆤 𒈠 𒀊 𒁺𒀀𒂷<br>
 𒁉 𒉡 𒍪<br>
 𒂼 𒈬 𒈠 𒈬 𒈬𒂵 𒈾 𒁺<br>
-𒂗𒈨𒇷 𒆬 𒍪 𒈨 𒋼 𒈾 𒈬<br>
-𒊩𒆪 𒀭 𒌓𒈣𒀏𒆠𒋳 𒋫 𒈬<br>
+𒂗𒈨𒇷 𒆬 𒍪 𒈨 𒋼 𒈾 𒈬 <br>
+𒊩𒆪 𒀭 𒌓𒈣𒀏𒆠𒋳 𒋫 𒈬 <br>
 𒁉 𒄩 𒈠 𒅆𒊒 𒉈<br>
 𒈣𒋽 𒊏 𒈾 𒄊 𒉆 𒈪 𒁺<br>
-𒌷 𒉌 𒀏 𒀀𒇉 𒀏 𒁺 𒀀 𒈣 𒈬 𒉌 𒊑<br>
-𒀀𒇉 𒉈 𒄾 𒆷 𒂊 𒆳 𒆭 𒉌 𒋛 𒅋 𒂊<br>
+𒌷 𒉌 𒀏 𒀀𒇉 𒀏 𒁺 𒀀 𒈣 𒈬 𒉌 𒊑 <br>
+𒀀𒇉 𒉈 𒄾 𒆷 𒂊 𒆳 𒆭 𒉌 𒋛 𒅋 𒂊 <br>
 𒁀𒂶𒂍 𒀀𒇉 𒉈 𒇲 𒀀 𒂊 𒅎 𒋾 𒀀 𒋫<br>
 𒃻 𒉈 𒋳 𒀀 𒈹 𒉌 𒌤<br>
-𒈗 𒁀 𒂶 𒊏 𒈬 𒈾 𒁺  𒈬 𒈾<br>
-𒌨𒊕 𒊊 𒍣𒂵 𒃮 𒃻 𒉡 𒌇<br>
-𒊩𒌆 𒄈 𒍪 𒍪𒀊 𒀀 𒃲 𒁲<br>
-𒂗𒆤 𒀀 𒉪 𒅅<br>
- 𒌨 𒊕 𒈠 𒀀 𒅗 𒍣𒂵 𒈬 𒊏 𒀊 𒃻<br>
- 𒊩𒌆 𒄈 𒋢 𒂍 𒍪𒂵 𒈬 𒊏 𒆕<br>
-𒈨 𒂵 𒈬 𒊏 𒀊 𒌌<br>
-𒊩𒆪 𒍪 𒌉 𒉣 𒄀 𒌅 𒁕<br>
-𒉪 𒅅 𒈨 𒋼 𒈾 𒊩𒌆 𒂚 𒀭 𒊑 𒉈 𒆤<br>
-𒊩𒆪 𒀭 𒌓𒈣𒀏𒆠𒋳 𒋫 𒈬<br>
+𒈗 𒁀 𒂶 𒊏 𒈬 𒈾 𒁺  𒈬 𒈾 <br>
+𒌨𒊕 𒊊 𒍣𒂵 𒃮 𒃻 𒉡 𒌇 <br>
+𒊩𒌆 𒄈 𒍪 𒍪𒀊 𒀀 𒃲 𒁲 <br>
+𒂗𒆤 𒀀 𒉪 𒅅 <br>
+ 𒌨 𒊕 𒈠 𒀀 𒅗 𒍣𒂵 𒈬 𒊏 𒀊 𒃻 <br>
+ 𒊩𒌆 𒄈 𒋢 𒂍 𒍪𒂵 𒈬 𒊏 𒆕 <br>
+𒈨 𒂵 𒈬 𒊏 𒀊 𒌌 <br>
+𒊩𒆪 𒍪 𒌉 𒉣 𒄀 𒌅 𒁕 <br>
+𒉪 𒅅 𒈨 𒋼 𒈾 𒊩𒌆 𒂚 𒀭 𒊑 𒉈 𒆤 <br>
+𒊩𒆪 𒀭 𒌓𒈣 𒀏𒆠𒋳 𒋫 𒈬 <br>
 𒄊𒁉 𒄩 𒈠 𒂷 𒂷<br>
-𒅗 𒌤 𒀀 𒉌 𒁀 𒌇 𒀀𒀭<br>
-𒈗 𒀀 𒉌 𒀬𒀬 𒁺 𒍪 𒉌 𒅗 𒌤 𒀀<br> 
-𒂗 𒊩𒌆 𒄈 𒋢 𒆤 𒁀 𒋾<br>
-𒂍 𒁀 𒂶 𒅗  𒉌 𒀝<br>
-𒉺𒋼𒋛 𒆤 𒂷 𒉐 𒄭  𒆠 𒈿 𒀀 𒉌 𒁀 𒁺<br>
-𒃻 𒉈 𒋳 𒀀 𒈹 𒉌 𒌤<br>
-𒆬𒂷 𒉐 𒄭 𒊏 𒈬 𒈾𒁺<br>
+𒅗 𒌤 𒀀 𒉌 𒁀 𒌇 𒀀𒀭 <br>
+𒈗 𒀀 𒉌 𒀬𒀬 𒁺 𒍪 𒉌 𒅗 𒌤 𒀀 <br> 
+𒂗 𒊩𒌆 𒄈 𒋢 𒆤 𒁀 𒋾 <br>
+𒂍 𒁀 𒂶 𒅗  𒉌 𒀝 <br>
+𒉺𒋼𒋛 𒆤 𒂷 𒉐 𒄭  𒆠 𒈿 𒀀 𒉌 𒁀 𒁺 <br>
+𒃻 𒉈 𒋳 𒀀 𒈹 𒉌 𒌤 <br>
+𒆬𒂷 𒉐 𒄭 𒊏 𒈬 𒈾𒁺 <br>
