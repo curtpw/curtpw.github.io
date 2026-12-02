@@ -80,11 +80,64 @@ Sumerian is more than just the founding language of mesopotamia. Long after the 
 𒊩𒆪 𒍪 𒌉 𒉣 𒄀 𒌅 𒁕 <br>
 𒉪 𒅅 𒈨 𒋼 𒈾 𒊩𒌆 𒂚 𒀭 𒊑 𒉈 𒆤 <br>
 𒊩𒆪 𒀭 𒌓𒈣 𒀏𒆠𒋳 𒋫 𒈬 <br>
-𒄊𒁉 𒄩 𒈠 𒂷 𒂷 <br>
-𒅗 𒌤 𒀀 𒉌 𒁀 𒌇 𒀀𒀭 <br>
-𒈗 𒀀 𒉌 𒀬𒀬 𒁺 𒍪 𒉌 𒅗 𒌤 𒀀 <br> 
-𒂗 𒊩𒌆 𒄈 𒋢 𒆤 𒁀 𒋾 <br>
-𒂍 𒁀 𒂶 𒅗  𒉌 𒀝 <br>
-𒉺𒋼𒋛 𒆤 𒂷 𒉐 𒄭  𒆠 𒈿 𒀀 𒉌 𒁀 𒁺 <br>
-𒃻 𒉈 𒋳 𒀀 𒈹 𒉌 𒌤 <br>
-𒆬𒂷 𒉐 𒄭 𒊏 𒈬 𒈾𒁺 <br>
+
+<!-- PHOTO GALLERY Group 1 -->
+<div class="spotlight-group">
+    <a class="spotlight" href="{{ '/assets/img/gallery/1.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/1.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/2.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/2.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/3.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/3.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/4.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/4.jpg' | relative_url }}" />
+    </a>
+</div>
+<!-- Group 2 -->
+<div class="spotlight-group">
+    <a class="spotlight" href="{{ '/assets/img/gallery/5.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/5.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/6.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/6.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/7.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/7.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/8.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/8.jpg' | relative_url }}" />
+    </a>
+</div>
+<!-- Group 3 -->
+<div class="spotlight-group">
+    <a class="spotlight" href="{{ '/assets/img/gallery/9.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/9.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/10.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/10.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/11.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/11.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/12.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/12.jpg' | relative_url }}" />
+    </a>
+</div>
+<!-- Group 4 -->
+<div class="spotlight-group">
+    <a class="spotlight" href="{{ '/assets/img/gallery/13.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/13.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/14.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/14.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/15.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/15.jpg' | relative_url }}" />
+    </a>
+    <a class="spotlight" href="{{ '/assets/img/gallery/16.jpg' | relative_url }}">
+        <img src="{{ '/assets/img/gallery/16.jpg' | relative_url }}" />
+    </a>
+</div>
