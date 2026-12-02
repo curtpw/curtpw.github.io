@@ -58,8 +58,6 @@ Sumerian is more than just the founding language of mesopotamia. Long after the 
 𒅆 𒈬 𒈾 𒉌 𒃻<br>
 𒅗𒌤 𒀀𒂵 𒉌 𒋤 𒁺 𒀀𒀭<br>
 𒅗 𒂊 𒈪 𒉌 𒅇<br>
-𒂵𒈾𒀊 𒅗𒂵 𒈾𒂵 𒈾𒀊 𒅗 <br>
-𒅗 𒁀 𒄩 𒈬 𒁕 𒁺<br>
 𒉺𒇻 𒈨 𒉆 𒉣 𒉌 𒊕 𒈠 𒀊<br> 
 𒃻 𒈪 𒆤 𒈠 𒀊 𒁺𒀀𒂷<br>
 𒁉 𒉡 𒍪<br>
