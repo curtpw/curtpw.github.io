@@ -1,7 +1,8 @@
 ---
 layout: post
 title: Introduction to the Sumerian Language
-date: 2015-05-15 21:01:00
+date: 2026-10-15 
+featured: true
 description: By Klaus Wagensonner
 tags: book reading textbook sumerian
 categories: posts books

@@ -6,7 +6,7 @@ subtitle: <a href='https://www.ethanjhulbert.org/sumerian-literature/scholar/2.1
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic.png
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>I'm in E Portland, a stone's throw from Division</p>
@@ -68,8 +68,8 @@ Sumerian is more than just the founding language of mesopotamia. Long after the 
 𒈣𒋽 𒊏 𒈾 𒄊 𒉆 𒈪 𒁺<br>
 𒌷 𒉌 𒀏 𒀀𒇉 𒀏 𒁺 𒀀 𒈣 𒈬 𒉌 𒊑 <br>
 𒀀𒇉 𒉈 𒄾 𒆷 𒂊 𒆳 𒆭 𒉌 𒋛 𒅋 𒂊 <br>
-𒁀𒂶𒂍 𒀀𒇉 𒉈 𒇲 𒀀 𒂊 𒅎 𒋾 𒀀 𒋫<br>
-𒃻 𒉈 𒋳 𒀀 𒈹 𒉌 𒌤<br>
+𒁀𒂶𒂍 𒀀𒇉 𒉈 𒇲 𒀀 𒂊 𒅎 𒋾 𒀀 𒋫 <br>
+𒃻 𒉈 𒋳 𒀀 𒈹 𒉌 𒌤 <br>
 𒈗 𒁀 𒂶 𒊏 𒈬 𒈾 𒁺  𒈬 𒈾 <br>
 𒌨𒊕 𒊊 𒍣𒂵 𒃮 𒃻 𒉡 𒌇 <br>
 𒊩𒌆 𒄈 𒍪 𒍪𒀊 𒀀 𒃲 𒁲 <br>
@@ -80,7 +80,7 @@ Sumerian is more than just the founding language of mesopotamia. Long after the 
 𒊩𒆪 𒍪 𒌉 𒉣 𒄀 𒌅 𒁕 <br>
 𒉪 𒅅 𒈨 𒋼 𒈾 𒊩𒌆 𒂚 𒀭 𒊑 𒉈 𒆤 <br>
 𒊩𒆪 𒀭 𒌓𒈣 𒀏𒆠𒋳 𒋫 𒈬 <br>
-𒄊𒁉 𒄩 𒈠 𒂷 𒂷<br>
+𒄊𒁉 𒄩 𒈠 𒂷 𒂷 <br>
 𒅗 𒌤 𒀀 𒉌 𒁀 𒌇 𒀀𒀭 <br>
 𒈗 𒀀 𒉌 𒀬𒀬 𒁺 𒍪 𒉌 𒅗 𒌤 𒀀 <br> 
 𒂗 𒊩𒌆 𒄈 𒋢 𒆤 𒁀 𒋾 <br>
