@@ -8,6 +8,7 @@ nav_order: 6
 calendar: true
 ---
 
+<div class="row mt-3" translate="no">
 𒂗 𒈤𒁲 𒀭𒆠 𒉪𒅅<br>
 𒀀𒀀𒂗𒆠𒄞𒁮𒀀 𒊑𒀀 𒄠𒃲𒂊𒌅𒁕<br>
 𒊩 𒅗𒂵 𒆳 𒃲 𒂗 𒆤 𒇷 𒆠 𒉘𒀭 𒆬𒂵<br>
@@ -63,5 +64,5 @@ calendar: true
 𒍚𒍣 𒌓𒁺 𒉌 𒍣 𒃶 𒅇 𒌅<br>
 𒃷𒉌 𒃷 𒍣 𒅇 𒌦 𒌓𒁺 𒂗<br>
 𒇯𒄦 𒂊 𒀭 𒂔𒈾𒄘 𒄷 𒈬 𒌦𒄥𒄥𒊑<br>
-
+</div>
 <a href='https://www.ethanjhulbert.org/sumerian-literature/scholar/1.1.3'>Enki and the world order

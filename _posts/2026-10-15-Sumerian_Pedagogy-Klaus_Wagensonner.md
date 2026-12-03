@@ -2,10 +2,10 @@
 layout: post
 title: Sumerian Pedagogy
 date: 2026-05-15 
-featured: true
+featured: false
 description: Presentation by Klaus Wagensonner
 tags: presentation reading education sumerian
-categories: posts books sample-posts
+categories: posts books 
 thumbnail: assets/img/Sumerian_Pedagogy_Developing_a_Textbook-Klaus_Wagensonner.jpg
 ---
 

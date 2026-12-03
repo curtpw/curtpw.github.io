@@ -24,6 +24,9 @@ latest_posts:
   enabled: false # true
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
+
+images:
+  spotlight: true
 ---
 
 I'm organizing a Sumerian and Akkadian language study/book group. Don't worry, I'm a novice myself. I'm flexible about the subject material if people are more interested in reading about Sumerian art/history/religion - any of that would help me get motivated with Sumerian grammar.
@@ -35,6 +38,7 @@ Akkadian was the lingua franca of mesopotamia for thousands of years. Babylonian
 
 Sumerian is more than just the founding language of mesopotamia. Long after the fall of Ur it continued to fulfill a crucial religious and spiritual role. Sumerian is the language spoken before the flood when divinity still walked the earth.
 
+<div class="row mt-3" translate="no">
 𒌓𒀭𒆠 𒀀 𒉆 𒋻 𒊑 𒁕<br>
 𒂊𒈨 𒃲 𒆷 𒊕 𒀭 𒈪 𒉌𒌈 𒅍<br>
 𒂗𒆤 𒂊 𒂗 𒊩𒌆 𒄈 𒍪  𒅆 𒍣 𒈬  𒁇<br>
@@ -80,35 +84,40 @@ Sumerian is more than just the founding language of mesopotamia. Long after the 
 𒊩𒆪 𒍪 𒌉 𒉣 𒄀 𒌅 𒁕 <br>
 𒉪 𒅅 𒈨 𒋼 𒈾 𒊩𒌆 𒂚 𒀭 𒊑 𒉈 𒆤 <br>
 𒊩𒆪 𒀭 𒌓𒈣 𒀏𒆠𒋳 𒋫 𒈬 <br>
+</div>
+
+<div class="caption">
+    The photographs in this gallery are from Sumer, Akkad, Babylonia, and Assyria. Mostly from Nineveh in Assyria. 
+</div>
 
 <!-- PHOTO GALLERY Group 1 -->
 <div class="spotlight-group">
     <a class="spotlight" href="{{ '/assets/img/gallery/1.jpg' | relative_url }}">
-        <img src="{{ '/assets/img/gallery/1.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/1s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight" href="{{ '/assets/img/gallery/2.jpg' | relative_url }}">
-        <img src="{{ '/assets/img/gallery/2.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/2s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight" href="{{ '/assets/img/gallery/3.jpg' | relative_url }}">
-        <img src="{{ '/assets/img/gallery/3.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/3s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight" href="{{ '/assets/img/gallery/4.jpg' | relative_url }}">
-        <img src="{{ '/assets/img/gallery/4.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/4s.jpg' | relative_url }}" />
     </a>
 </div>
 <!-- Group 2 -->
 <div class="spotlight-group">
     <a class="spotlight" href="{{ '/assets/img/gallery/5.jpg' | relative_url }}">
-        <img src="{{ '/assets/img/gallery/5.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/5s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight" href="{{ '/assets/img/gallery/6.jpg' | relative_url }}">
-        <img src="{{ '/assets/img/gallery/6.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/6s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight" href="{{ '/assets/img/gallery/7.jpg' | relative_url }}">
-        <img src="{{ '/assets/img/gallery/7.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/7s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight" href="{{ '/assets/img/gallery/8.jpg' | relative_url }}">
-        <img src="{{ '/assets/img/gallery/8.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/8s.jpg' | relative_url }}" />
     </a>
 </div>
 <!-- Group 3 -->

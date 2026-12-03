@@ -8,7 +8,7 @@ description: 𒈹𒀞𒀀𒉎𒈨𒉈𒅍𒊒
 toc:
   sidebar: left
 ---
-
+<div class="row mt-3" translate="no">
 𒌓𒃲 𒈨𒉈<br>
 𒈹𒀞𒀀𒉎𒈨𒉈 𒅍𒊒<br>
 𒆠𒂗𒆤𒇷 𒉈 𒅔𒅗𒂵<br>
@@ -33,3 +33,4 @@ toc:
 𒅆𒍪 𒀀𒀭 𒊕𒆠 𒍪 𒂂 𒁮<br>
 𒂗𒆤𒇷 𒍝 𒀀 𒊏 𒈬𒊏𒀭<br>
 𒁄𒁄𒂊𒈹𒄰<br>
+</div>
