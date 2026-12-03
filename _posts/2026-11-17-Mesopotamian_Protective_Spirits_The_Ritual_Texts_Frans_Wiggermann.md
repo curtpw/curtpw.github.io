@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Mesopotamian Protective Spirits: The Ritual Texts
+title: Mesopotamian Protective Spirits - The Ritual Texts
 date: 2026-11-17 
 featured: false
 description: By Frans Wiggerman
