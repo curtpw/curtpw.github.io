@@ -125,31 +125,31 @@ Sumerian is more than just the founding language of mesopotamia. Long after the 
 <!-- Group 3 -->
 <div class="spotlight-group" class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
     <a class="spotlight col" href="{{ '/assets/img/gallery/9.jpg' | relative_url }}" data-theme="white" data-fit="cover">
-        <img src="{{ '/assets/img/gallery/9.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/9s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight col" href="{{ '/assets/img/gallery/10.jpg' | relative_url }}" data-theme="white" data-fit="cover">
-        <img src="{{ '/assets/img/gallery/10.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/10s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight col" href="{{ '/assets/img/gallery/11.jpg' | relative_url }}" data-theme="white" data-fit="cover">
-        <img src="{{ '/assets/img/gallery/11.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/11s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight col" href="{{ '/assets/img/gallery/12.jpg' | relative_url }}" data-theme="white" data-fit="cover">
-        <img src="{{ '/assets/img/gallery/12.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/12s.jpg' | relative_url }}" />
     </a>
 </div>
 <!-- Group 4 -->
 <div class="spotlight-group" class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3">
     <a class="spotlight col" href="{{ '/assets/img/gallery/13.jpg' | relative_url }}" data-theme="white" data-fit="cover">
-        <img src="{{ '/assets/img/gallery/13.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/13s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight col" href="{{ '/assets/img/gallery/14.jpg' | relative_url }}" data-theme="white" data-fit="cover">
-        <img src="{{ '/assets/img/gallery/14.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/14s.jpg' | relative_url }}" />
     </a>
     <a class="spotlight col" href="{{ '/assets/img/gallery/15.jpg' | relative_url }}" data-theme="white" data-fit="cover">
-        <img src="{{ '/assets/img/gallery/15.jpg' | relative_url }}" />
+        <img src="{{ '/assets/img/gallery/15s.jpg' | relative_url }}" />
     </a>
-    <a class="spotlight col" href="{{ '/assets/img/gallery/16.jpg' | relative_url }}" data-theme="white" data-fit="cover">
-        <img src="{{ '/assets/img/gallery/16.jpg' | relative_url }}" />
+    <a class="spotlight col" href="{{ '/assets/img/gallery/17.jpg' | relative_url }}" data-theme="white" data-fit="cover">
+        <img src="{{ '/assets/img/gallery/17s.jpg' | relative_url }}" />
     </a>
 </div>
 
