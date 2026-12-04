@@ -4,7 +4,7 @@ title: Electronic Text Corpus Of Sumerian Literature
 description: The Electronic Text Corpus of Sumerian Literature (ETCSL), a project of the University of Oxford, comprises a selection of nearly 400 literary compositions recorded on sources which come from ancient Mesopotamia (modern Iraq) and date to the late third and early second millennia BCE
 img: assets/img/Electronic_Text_Corpus_Of_Sumerian_Literature.jpg
 redirect: https://etcsl.orinst.ox.ac.uk/
-importance: 3
+importance: 4
 category: reference
 ---
 

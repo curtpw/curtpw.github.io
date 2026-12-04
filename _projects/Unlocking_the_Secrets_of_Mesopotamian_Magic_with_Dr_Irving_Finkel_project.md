@@ -1,11 +1,11 @@
 ---
 layout: page
-title: Electronic Text Corpus Of Sumerian Literature
-description: The Electronic Text Corpus of Sumerian Literature (ETCSL), a project of the University of Oxford, comprises a selection of nearly 400 literary compositions recorded on sources which come from ancient Mesopotamia (modern Iraq) and date to the late third and early second millennia BCE
+title: Unlocking the Secrets of Mesopotamian Magic with Dr. Irving Finkel VIDEO
+description: Join renowned expert Dr. Irving Finkel as he unveils fascinating evidence of the use of magic in the ancient civilization of Mesopotamia. Through a detailed examination of cuneiform tablets, Dr. Finkel will reveal how the Mesopotamians employed magic to improve their daily lives or, most importantly, prevent the approach of evil and conquer the world of ghosts., demons, and devils. This is a unique opportunity to gain a deeper understanding of an ancient world that has long captivated the imagination. Dr. Finkel's expertise and engaging presentation style will transport you back in time as you learn about the rituals, spells, and incantations used by the Mesopotamians to influence their world.
 img: assets/img/Unlocking_the_Secrets_of_Mesopotamian_Magic_with_Dr_Irving_Finkel.jpg
-redirect: https://etcsl.orinst.ox.ac.uk/
-importance: 3
-category: reference
+redirect: https://www.youtube.com/watch?v=THA1Ez_kw0g
+importance: 2
+category: video reference
 ---
 
 Every project has a beautiful feature showcase page.
