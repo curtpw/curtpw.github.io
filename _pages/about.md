@@ -31,7 +31,7 @@ images:
 
 I'm organizing a Sumerian and Akkadian language study/book group. Don't worry, I'm a novice myself. I'm flexible about the subject material if people are more interested in reading about Sumerian art/history/religion - any of that would help me get motivated with Sumerian grammar.
 
-If 𒌓𒀭𒆠𒀀𒉆 𒋻𒊑𒁕, and you have a background in Assyriology and related persuits, I would love to get your help. I'm willing to put quite a bit of effort into this if someone wants to collaborate.
+If 𒌓𒀭𒆠𒀀𒉆 𒋻𒊑𒁕, and you have a background in Assyriology and related pursuits, I would love to get your help. I'm willing to put quite a bit of effort into this if someone wants to collaborate.
 
 Sumerian and Akkadian?
 Akkadian was the lingua franca of mesopotamia for thousands of years. Babylonian and Assyrian are dialects of Akkadian. 
