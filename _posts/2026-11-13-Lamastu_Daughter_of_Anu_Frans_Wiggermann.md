@@ -1,6 +1,6 @@
 ---
 layout: post
-title: The Demon Lamashtu - Devourer of Children
+title: The Demon Lamashtu (𒀭𒈕𒈨) - Daughter of Anu
 date: 2026-11-13 
 featured: false
 description: By Frans Wiggerman
@@ -9,7 +9,7 @@ categories: posts article academic
 thumbnail: assets/img/Lamastu_Daughter_of_Anu_Frans_Wiggermann.jpg
 ---
 
-## Wiggerman was part of a small group of mostly boomer and silent generation assyriologists who had/have a conspicious interest in Mesopotamian religious practices, including rituals, incantations, exorcism and the like.
+## Lamashtu (Akkadian) AKA Lamastu (Akkadian) AKA Demme (Sumerian) AKA Kamadme (Sumerian) AKA The Devourer of Children (by reputation) is one of the most feared demons. In many ways she can be seen as a goddess in her own right. The best known excorsism ritual used against her involves the invocation of an even more powerful demon which is pretty wild for Asipu protective and healing practices. 
 
 <div class="caption">
   <a href="https://www.nino-leiden.nl/message/in-memoriam-frans-wiggermann-(1948-2024)" target="_blank" rel="noopener">

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Mesopotamian Pandemonium - A Provisional Census of Supernatural Agency
+title: Mesopotamian Pandemonium - A Provisional Census of Religious Agency
 date: 2026-11-14 
 featured: false
 description: By Frans Wiggerman
