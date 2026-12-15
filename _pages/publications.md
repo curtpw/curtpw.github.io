@@ -1,7 +1,7 @@
 ---
 layout: page
-permalink: /𒂗𒈤𒁲𒀭𒆠𒉪𒅅𒉎𒋼𒈾/
-title: 𒂗𒈤𒁲𒀭𒆠𒉪𒅅𒉎𒋼𒈾
+permalink: /𒂗𒈤𒁲𒀭𒆠𒉪𒅅𒉎/
+title: 𒂗𒈤𒁲𒀭𒆠𒉪𒅅𒉎
 description: 𒀀𒀀𒂗𒆠𒄞𒁮𒀀 𒊑𒀀 𒄠 𒃲𒂊𒌅𒁕 𒊩 𒅗𒂵 𒆳 𒃲 𒂗𒆤𒇷𒆠 𒉘 𒀭 𒆬𒂵
 nav: true
 nav_order: 2

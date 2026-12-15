@@ -1,8 +1,8 @@
 ---
 layout: page
-permalink: /𒊩𒌆𒈨𒊏𒌓𒈦𒄘𒃼𒌓𒁺𒀀/
-title: 𒊩𒌆𒈨𒊏𒌓𒈦𒄘𒃼𒌓𒁺𒀀
-description: 𒊩𒍣𒈨𒉈𒅍𒊒𒆠𒉘𒀭𒀀
+permalink: /𒊩𒌆𒈨𒊏𒌓𒈦𒄘/
+title: 𒊩𒌆𒈨𒊏𒌓𒈦𒄘
+description: 𒊩𒍣𒈨𒉈𒅍𒊒𒆠𒉘
 nav: true
 nav_order: 4
 ---
