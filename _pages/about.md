@@ -29,14 +29,18 @@ images:
   spotlight: true
 ---
 
-I'm organizing a Sumerian and Akkadian language study/book group. Don't worry, I'm a novice myself. I'm flexible about the subject material if people are more interested in reading about Sumerian art/history/religion - any of that would help me get motivated with Sumerian grammar.
+Sumerian and Akkadian language study/book group. Subject material beyond language is flexible: art/history/religion/practices related to Sumerian and Akkadian speaking cultures.
 
-If 𒌓𒀭𒆠𒀀𒉆 𒋻𒊑𒁕, and you have a background in Assyriology and related pursuits, I would love to get your help. I'm willing to put quite a bit of effort into this if someone wants to collaborate.
+If 𒌓𒀭𒆠𒀀𒉆 𒋻𒊑𒁕, and you have a background in Assyriology and or related pursuits, I would love to get your help.
 
-Sumerian and Akkadian?
-Akkadian was the lingua franca of mesopotamia for thousands of years. Babylonian and Assyrian are dialects of Akkadian. 
+Akkadian was the lingua franca of mesopotamia for thousands of years. Babylonian and Assyrian are dialects of Akkadian. Akkadian is the first Semitic language: Hebrew, Arabic and many others originated from Akkadian. Some Semitic material made its way into the Indo-European lineage by way of Phoenician and Ancient Greek so there is a tiny bit of Akkadian in what you are currently reading.
 
-Sumerian is more than just the founding language of mesopotamia. Long after the fall of Ur it continued to fulfill a crucial religious and spiritual role. Sumerian is the language spoken before the flood when divinity still walked the earth.
+Sumerian is the first written language. The majority of the existing Sumerian corpus, however, was produced by Akkadian speakers long after the fall of Ur. Sumerian is the language spoken before the flood when the antediluvian Anunnaki walked the earth and conversed with humans. In general, incantations and rituals will only have power if they are spoken in Sumerian. Or so I've heard. Sumerian is a "language isolate": it came from nothing and nothing came from it.
+
+If you want an idea of how Akkadian speakers (specifically Assyrian) approached liturgical Sumerian, I highly recommend 
+<a href="{{ '/assets/pdf/I_Read_the_Inscriptions_from_before_the_Flood_Neo-Sumerian_Influences_in_Ashurbanipals_Royal_Self-Image_Natalie_Naomi_May.pdf' | relative_url }}" target="_blank" rel="noopener">"I Read the Inscriptions from before the Flood..." Neo-Sumerian Influences in Ashurbanipal's Royal Self-Image by Natalie May</a>. It's short. 
+
+
 
 <div class="row mt-3" translate="no">
 𒌓𒀭𒆠 𒀀 𒉆 𒋻 𒊑 𒁕<br>

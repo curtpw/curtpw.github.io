@@ -1,22 +1,36 @@
 ---
 layout: page
-permalink: /Psychedelics etc/
-title: Psychedelics etc
+permalink: /𒌓𒃲𒈨𒉈/
+title: 𒌓𒃲𒈨𒉈
 nav: true
 nav_order: 5
-description: Mesopotamian Ayahuasca
+description: 𒈹𒀞𒀀𒉎𒈨𒉈𒅍𒊒
 toc:
   sidebar: left
 ---
 <div class="row mt-3" translate="no">
-Educational material on Sumerian, Akkadian and all the associated civilizations is dominated by Academics and religious (Christian and Jewish) scholars. This is an extremely biased perspective with lots of strong incentives at work. Because of this bias, mind altering substances, sex, and earnest faith (in Mesopatamion religions) are all de-emphasized. Some of this suppression is awkwardly transparent, especially in commentaries on ubiquitous texts like Gilgamesh. Leaving sex and faith aside, it is worth noting that several substances, most notably Peganum Harmala (Syrian Rue) were in wide use throughout the history of Sumer, Akkad, Babylon, Assyria etc. Even now there are many people in Syria, Iraq and Iran who burn Syrian Rue to ward off bad luck and the 'Evil Eye'.
-
-Peganum Harmala (or rather the contained Harmala alkaloids) is a potent MAOI (MonoAmine Oxidase Inhibitor) - just like Banisteriopsis Caapi, one of the two components in traditional ayahuasca. In fact, Peganum Harmala can and should be used as a substitute for B. Caapi. I am not aware of any Middle Eastern DMT containing plants in use with P. Harmala so I can't speculate on any experience paralel to ayahuasca. I am an avid gardener -everything from bonsai to roses, rehabilitating ancient trees and, yes, psychoactive plants. I grow token quantities of B. Caapi, Psychotria viridis and Tabernanthe Iboga. All of these plants take a REALLY LONG TIME TO GROW. My P. Viridis seeds took 6 months to germinate (typical) and the plants are two inches tall after almost a year. All of these plants have spiritual importance to indigenous communities and they have all become extremely rare because of over consumption by Westerners. Unlike the B. Caapi, Syrian Rue can be sustainably grown quite easily and is very inexpensive (I buy it on Ebay).
-</div>
-
-<div class="row mt-3">
-    {% include figure.liquid loading="eager" path="assets/img/peganum-harmala-rue.jpg" class="img-fluid rounded z-depth-1" zoomable=true %}
-    <div class="caption">
-    	Peganum Harmala AKA Syrian Rue
-	</div>
+𒌓𒃲 𒈨𒉈<br>
+𒈹𒀞𒀀𒉎𒈨𒉈 𒅍𒊒<br>
+𒆠𒂗𒆤𒇷 𒉈 𒅔𒅗𒂵<br>
+𒋢𒊊𒊓 𒊊𒂷𒅎 𒈠 𒍣 𒍣𒉈𒂗<br>
+𒋝𒉏 𒈠 𒆤𒌑𒁶<br>
+𒁶𒈤 𒁳 𒉌<br>
+𒌨 𒊕𒃲 𒃲 𒄘𒌇 𒁉𒁶<br>
+𒅗𒁉𒆠 𒈬 𒆠 𒄩𒊏𒀊<br>
+𒌨 𒊕𒃲 𒄘 𒌇 𒈗 𒊩𒌆 𒂊 𒉈<br>
+𒂊𒆠 𒄩 𒊏 𒀊 𒄄 𒄄<br>
+𒅗𒁉𒆠 𒄩𒊏 𒀊𒂊<br>
+𒊩𒌆 𒈬𒍪𒀊 𒋫 𒅆 𒈬 𒉌 𒅔 𒃻<br>
+𒀭𒉌 𒊕𒁉 𒄊𒆠 𒈬 𒈬𒊏𒀊𒅗<br>
+𒀭𒈗𒁕𒈨 𒁀𒀀𒈨𒂗<br>
+𒂗𒆤𒁶𒍠 𒄄 𒋛 𒀀 𒈨𒂗<br>
+𒅗 𒈤 𒌺 𒈾 𒈬 𒌦𒁇𒊑𒂗<br>
+𒉢𒁶𒀭𒋫𒌺𒈾𒅗<br>
+𒍣𒁺 𒈬 𒌦 𒉌 𒉈𒊒𒁺𒈬𒉌𒆪 𒉈𒊒 𒈬 𒉌<br>
+𒍣𒁺 𒂍𒃲𒆷 𒌓𒉆𒈪 𒈬 𒈾𒌓𒁺<br>
+𒁉 𒅗𒂵 𒁉 𒅎𒈠𒉌𒅁𒄄𒄄𒅔<br>
+𒈗𒊏𒌦𒈬 𒈾<br>
+𒅆𒍪 𒀀𒀭 𒊕𒆠 𒍪 𒂂 𒁮<br>
+𒂗𒆤𒇷 𒍝 𒀀 𒊏 𒈬𒊏𒀭<br>
+𒁄𒁄𒂊𒈹𒄰<br>
 </div>
