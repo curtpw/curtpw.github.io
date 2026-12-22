@@ -7,6 +7,7 @@ nav: true
 nav_order: 4
 ---
 
+<div class="row mt-3" translate="no">
 𒊩𒌆𒈨 𒊏 𒌓 𒈦𒄘𒃼𒌓𒁺𒀀<br>
 𒊩 𒍣 𒈨𒉈 𒅍𒊒 𒆠 𒉘 𒀭𒀀<br>
 𒉡𒈪𒉭𒀭𒈾𒈽𒆟 𒃲𒃲𒆷<br>
@@ -75,3 +76,4 @@ nav_order: 4
 𒈪𒁖 𒆬 𒂷𒄷 𒈬𒅔𒆭𒊑𒂗<br>
 𒂗𒈨𒂗𒂗𒃶𒌌𒀭𒈾𒈨𒂗<br>
 𒈠𒁲𒀊 𒉌𒅍𒊒 𒂰𒇲 𒉌𒅗<br>
+</div>
