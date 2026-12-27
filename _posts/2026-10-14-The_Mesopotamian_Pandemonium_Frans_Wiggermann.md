@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Mesopotamian Pandemonium - A Provisional Census of Religious Agency
-date: 2026-11-14 
+date: 2026-10-14 
 featured: false
 description: By Frans Wiggerman
 tags: religion esotericism sumerian akkadian assyrian

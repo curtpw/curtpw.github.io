@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Early Mesopotamian Incantations and Rituals
-date: 2026-11-10 
+date: 2026-11-19 
 featured: false
 description: By J. VAN DIJK, A. GOETZE and M.I. HUSSEY
 tags: religion esotericism sumerian akkadian elamite
