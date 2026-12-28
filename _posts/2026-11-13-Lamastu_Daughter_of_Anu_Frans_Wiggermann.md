@@ -9,7 +9,7 @@ categories: posts article academic
 thumbnail: assets/img/Lamastu_Daughter_of_Anu_Frans_Wiggermann.jpg
 ---
 
-## Lamashtu (Akkadian) AKA Lamastu (Akkadian) AKA Demme (Sumerian) AKA Kamadme (Sumerian) AKA The Devourer of Children (by reputation) is one of the most feared demons. In many ways she can be seen as a goddess in her own right. The best known excorsism ritual used against her involves the invocation of an even more powerful demon which is pretty wild for Asipu protective and healing practices. 
+### Lamashtu (Akkadian) AKA Lamastu (Akkadian) AKA Demme (Sumerian) AKA Kamadme (Sumerian) AKA The Devourer of Children (by reputation) is one of the most feared demons. In many ways she can be seen as a goddess in her own right. The best known excorsism ritual used against her involves the invocation of an even more powerful demon which is pretty wild for Asipu protective and healing practices. 
 
 <div class="caption">
   <a href="https://www.nino-leiden.nl/message/in-memoriam-frans-wiggermann-(1948-2024)" target="_blank" rel="noopener">

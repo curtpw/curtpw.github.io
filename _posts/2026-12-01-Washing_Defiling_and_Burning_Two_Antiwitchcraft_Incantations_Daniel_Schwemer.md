@@ -9,7 +9,7 @@ categories: posts article academic
 thumbnail: assets/img/Washing_Defiling_and_Burning_Two_Antiwitchcraft_Incantations_Daniel_Schwemer.jpg
 ---
 
-## The corpus of Sumerian anti-witchcraft incantations, whether accompanied by an Akkadian translation or not, is still small 1 , and the vast
+The corpus of Sumerian anti-witchcraft incantations, whether accompanied by an Akkadian translation or not, is still small 1 , and the vast
 majority of incantations of this genre, like all witchcraft-specific incantations of Maqlü, are composed in Akkadian. Two extensive Sumerian incantations of the Marduk-Ea type are attested already in Old Babylonian copies3, as is a short spell against a witch followed by an usburruda ("to undo witchcraft") rubric. A bilingual incantation addressing Gira is known from a Late Old Babylonian (?) tablet found at Susa; the hyninic introduction of the text praises the Fire-god as the one who burns warlock and witch, but the fragmentary State of the text does not reveal whether counter-acting witchcraft is the main concern of the composition as a whole.
 
 <div class="row mt-3">
